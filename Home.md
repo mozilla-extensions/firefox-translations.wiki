@@ -1,0 +1,1 @@
+This wiki contains some potentially useful resources that are not specifically tied to the source code (and thus should be versioned instead) and are not specifically bug/issue reports. 
